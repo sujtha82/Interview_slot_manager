@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "interview-slots": {
+      "command": "python",
+      "args": ["C:\\Documents\\Interview_slot_manager\\backend\\mcp_interview_server.py"]
+    }
+  }
+}
